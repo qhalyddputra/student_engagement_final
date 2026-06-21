@@ -1,0 +1,51 @@
+StudentID,Age,Program,YearOfStudy,AttendanceRate,LMS_LoginFrequency,AssignmentSubmissionRate,AvgScore,ForumParticipation,GeneratedFeedback,SentimentScore,EngagementLevel
+S001,21,Computer Science,2,91.0,23,95.0,86.0,15,Actively participates and consistently completes coursework on time.,0.83,High
+S002,22,Artificial Intelligence,3,92.0,24,96.0,87.0,16,Actively participates and consistently completes coursework on time.,0.84,High
+S003,23,Software Engineering,4,93.0,25,97.0,88.0,17,Actively participates and consistently completes coursework on time.,0.85,High
+S004,24,Information Systems,1,94.0,26,98.0,89.0,18,Actively participates and consistently completes coursework on time.,0.86,High
+S005,20,Data Science,2,95.0,27,99.0,90.0,19,Actively participates and consistently completes coursework on time.,0.87,High
+S006,21,Computer Science,3,96.0,28,100.0,91.0,20,Actively participates and consistently completes coursework on time.,0.88,High
+S007,22,Artificial Intelligence,4,97.0,29,94.0,92.0,14,Actively participates and consistently completes coursework on time.,0.89,High
+S008,23,Software Engineering,1,98.0,22,95.0,93.0,15,Actively participates and consistently completes coursework on time.,0.9,High
+S009,24,Information Systems,2,90.0,23,96.0,94.0,16,Actively participates and consistently completes coursework on time.,0.91,High
+S010,20,Data Science,3,91.0,24,97.0,95.0,17,Actively participates and consistently completes coursework on time.,0.92,High
+S011,21,Computer Science,4,92.0,25,98.0,85.0,18,Actively participates and consistently completes coursework on time.,0.93,High
+S012,22,Artificial Intelligence,1,93.0,26,99.0,86.0,19,Actively participates and consistently completes coursework on time.,0.94,High
+S013,23,Software Engineering,2,94.0,27,100.0,87.0,20,Actively participates and consistently completes coursework on time.,0.95,High
+S014,24,Information Systems,3,95.0,28,94.0,88.0,14,Actively participates and consistently completes coursework on time.,0.96,High
+S015,20,Data Science,4,96.0,29,95.0,89.0,15,Actively participates and consistently completes coursework on time.,0.82,High
+S016,21,Computer Science,1,97.0,22,96.0,90.0,16,Actively participates and consistently completes coursework on time.,0.83,High
+S017,22,Artificial Intelligence,2,98.0,23,97.0,91.0,17,Actively participates and consistently completes coursework on time.,0.84,High
+S018,23,Software Engineering,3,90.0,24,98.0,92.0,18,Actively participates and consistently completes coursework on time.,0.85,High
+S019,24,Information Systems,4,84.0,14,82.0,80.0,10,Shows moderate engagement and completes most learning activities.,0.49,Medium
+S020,20,Data Science,1,75.0,15,83.0,71.0,6,Shows moderate engagement and completes most learning activities.,0.3,Medium
+S021,21,Computer Science,2,76.0,16,84.0,72.0,7,Shows moderate engagement and completes most learning activities.,0.31,Medium
+S022,22,Artificial Intelligence,3,77.0,17,85.0,73.0,8,Shows moderate engagement and completes most learning activities.,0.32,Medium
+S023,23,Software Engineering,4,78.0,18,86.0,74.0,9,Shows moderate engagement and completes most learning activities.,0.33,Medium
+S024,24,Information Systems,1,79.0,13,79.0,75.0,10,Shows moderate engagement and completes most learning activities.,0.34,Medium
+S025,20,Data Science,2,80.0,14,80.0,76.0,6,Shows moderate engagement and completes most learning activities.,0.35,Medium
+S026,21,Computer Science,3,81.0,15,81.0,77.0,7,Shows moderate engagement and completes most learning activities.,0.36,Medium
+S027,22,Artificial Intelligence,4,82.0,16,82.0,78.0,8,Shows moderate engagement and completes most learning activities.,0.37,Medium
+S028,23,Software Engineering,1,83.0,17,83.0,79.0,9,Shows moderate engagement and completes most learning activities.,0.38,Medium
+S029,24,Information Systems,2,84.0,18,84.0,80.0,10,Shows moderate engagement and completes most learning activities.,0.39,Medium
+S030,20,Data Science,3,75.0,13,85.0,71.0,6,Shows moderate engagement and completes most learning activities.,0.4,Medium
+S031,21,Computer Science,4,76.0,14,86.0,72.0,7,Shows moderate engagement and completes most learning activities.,0.41,Medium
+S032,22,Artificial Intelligence,1,77.0,15,79.0,73.0,8,Shows moderate engagement and completes most learning activities.,0.42,Medium
+S033,23,Software Engineering,2,78.0,16,80.0,74.0,9,Shows moderate engagement and completes most learning activities.,0.43,Medium
+S034,24,Information Systems,3,79.0,17,81.0,75.0,10,Shows moderate engagement and completes most learning activities.,0.44,Medium
+S035,20,Data Science,4,88.0,5,82.0,82.0,6,Shows moderate engagement and completes most learning activities.,0.45,Medium
+S036,21,Computer Science,1,74.0,24,68.0,84.0,1,Limited participation and inconsistent engagement with coursework.,-0.64,Low
+S037,22,Artificial Intelligence,2,61.0,3,69.0,56.0,2,Limited participation and inconsistent engagement with coursework.,-0.63,Low
+S038,23,Software Engineering,3,62.0,4,70.0,57.0,3,Limited participation and inconsistent engagement with coursework.,-0.62,Low
+S039,24,Information Systems,4,63.0,5,71.0,58.0,1,Limited participation and inconsistent engagement with coursework.,-0.61,Low
+S040,20,Data Science,1,64.0,2,62.0,59.0,2,Limited participation and inconsistent engagement with coursework.,-0.8,Low
+S041,21,Computer Science,2,65.0,3,63.0,60.0,3,Limited participation and inconsistent engagement with coursework.,-0.79,Low
+S042,22,Artificial Intelligence,3,66.0,4,64.0,61.0,1,Limited participation and inconsistent engagement with coursework.,-0.78,Low
+S043,23,Software Engineering,4,67.0,5,65.0,62.0,2,Limited participation and inconsistent engagement with coursework.,-0.77,Low
+S044,24,Information Systems,1,68.0,2,66.0,63.0,3,Limited participation and inconsistent engagement with coursework.,-0.76,Low
+S045,20,Data Science,2,69.0,3,67.0,64.0,1,Limited participation and inconsistent engagement with coursework.,-0.75,Low
+S046,21,Computer Science,3,70.0,4,68.0,65.0,2,Limited participation and inconsistent engagement with coursework.,-0.74,Low
+S047,22,Artificial Intelligence,4,,5,69.0,66.0,3,Limited participation and inconsistent engagement with coursework.,-0.73,Low
+S048,23,Software Engineering,1,60.0,2,,55.0,1,Limited participation and inconsistent engagement with coursework.,-0.72,Low
+S049,24,Information Systems,2,61.0,3,71.0,,2,Limited participation and inconsistent engagement with coursework.,-0.71,Low
+S050,20,Data Science,3,74.0,22,62.0,83.0,3,Limited participation and inconsistent engagement with coursework.,-0.7,Low
